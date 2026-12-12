@@ -764,7 +764,7 @@ return 0;
 
 /* =====================================================================
    Do the Lunar-Solar terms for the SGDP4_dpper() function (normally only
-   every 1/2 hour needed. Seperate function so initialisng could save the
+   every 1/2 hour needed. Separate function so initialisng could save the
    epoch terms to zero them. Not sure if this is a good thing (some believe
    it the way the equations were intended) as the two-line elements may
    be computed to give the right answer with out this (which I would hope
